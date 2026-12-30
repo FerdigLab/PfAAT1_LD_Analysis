@@ -57,7 +57,7 @@ Installed by Section 1: `malariagen_data`, PLINK 2, bcftools, tabix.
 Section 10 additionally builds [hmmIBD-rs](https://github.com/bguo068/hmmibd-rs)
 and [hmmIBD](https://github.com/glipsnort/hmmIBD).
 
-PLINK 2 version used: `<paste the output of plink2 --version>`. The behaviour of
+PLINK 2 version used: `<PLINK v2.0.0>`. The behaviour of
 `--r2-unphased` has changed across alpha releases.
 
 ## Citation
